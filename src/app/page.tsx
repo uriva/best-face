@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import { useFaceStore } from '@/lib/useFaceStore';
 import { Navbar } from '@/components/Navbar';
 import { LandingHero } from '@/components/LandingHero';
@@ -151,7 +152,7 @@ export default function Home() {
             <span>• Single Mutual Match Engine</span>
           </div>
 
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-6">
             <button
               onClick={() => setIsGaleShapleyOpen(true)}
               className="hover:text-black transition-colors cursor-pointer"
@@ -164,6 +165,12 @@ export default function Home() {
             >
               Faces Leaderboard
             </button>
+            <Link href="/privacy" className="hover:text-black transition-colors">
+              Privacy
+            </Link>
+            <Link href="/terms" className="hover:text-black transition-colors">
+              Terms
+            </Link>
           </div>
         </div>
       </footer>
